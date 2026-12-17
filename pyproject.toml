@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exokappa"
+version = "0.1.0"
+description = "Medición bayesiana de la fase de marcha y asistencia por RL en un exoesqueleto simulado de miembros inferiores (MuJoCo)"
+authors = [{name = "Miguel Ángel Álvarez Guzmán"}, {name = "Erik Danilo Chavaco Hurtado"}]
+requires-python = ">=3.10"
+dependencies = ["mujoco>=3.1", "numpy", "scipy", "pandas", "matplotlib", "mediapy"]
+
+[tool.setuptools]
+packages = ["exokappa"]
